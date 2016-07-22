@@ -2,6 +2,17 @@
 * [In depth coding guidelines](http://bitesofcode.blogspot.com.co/2011/10/in-depth-coding-guidelines.html)
 * [pyqt coding style guidelines](http://bitesofcode.blogspot.com.co/2011/10/pyqt-coding-style-guidelines.html)
 
+
+# Imports 
+
+```python
+from qtpy import PYQT5
+from qtpy.QtCore import QEvent, QPoint, QSize, Qt, QUrl, Signal
+from qtpy.QtGui import QBrush, QColor, QDesktopServices, QIcon, QPen
+from qtpy.QtWidgets import (QAbstractItemView, QItemDelegate, QMenu,
+                            QTableView, QWidget)
+```
+
 # Methods
 When developing PyQt applications - as mentioned before - its good to follow the naming style that Qt uses for your classes.
 
