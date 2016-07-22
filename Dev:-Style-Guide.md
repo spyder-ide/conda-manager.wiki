@@ -1,3 +1,6 @@
+# Based on
+* [In depth coding guidelines](http://bitesofcode.blogspot.com.co/2011/10/in-depth-coding-guidelines.html)
+* [pyqt coding style guidelines](http://bitesofcode.blogspot.com.co/2011/10/pyqt-coding-style-guidelines.html)
 
 # Methods
 When developing PyQt applications - as mentioned before - its good to follow the naming style that Qt uses for your classes.
