@@ -13,15 +13,18 @@ When possible, try to organize your code alphabetically.  This makes it easy to 
 Never mix return types.  Even though Python is a non-typed language, you shouldn't mix a return type.  If your method returns an object - don't return False if it can't find one - return None.  If you need to return a boolean to flag if something succeeded or failed, then always return that value - return a tuple with the result of the method, and whether or not it succeeded.  This makes it much easier on those using your code to only have to worry about one output type.
 
 
-# Variables inside a subclassed widget should be private and define the general scheme:
+# Instance variables
+Variables inside a subclassed widget should be private and define the general scheme:
+
+```python
+self._[typesubtype]_[description]  # Subtype if it applies
+```
 
 ## Button widgets
 
 All of the different button classes that you see in designer under the Buttons group in the widget box inherit from the same base class: QAbstractButton.  As such - there is a lot of commonly shared properties between them. 
 
 ```python
-self._[typesubtype]_[description]  # Subtype if it applies
-
 self._button_description           # QPushButton
 self._buttontool_description       # QToolButton
 self._buttonradio_description      # QRadioButton
